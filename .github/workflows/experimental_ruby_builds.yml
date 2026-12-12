@@ -9,8 +9,8 @@ env:
   JRUBY_OPTS: --debug
 
 # Experimental platforms / Ruby versions:
-#  - Ubuntu: MRI (head), TruffleRuby (head), JRuby (head)
-#  - Windows: MRI (head), JRuby (head), JRuby (9.4)
+#  - Ubuntu: MRI (head), TruffleRuby (24, head), JRuby (10.0, head)
+#  - Windows: MRI (3.3, head), JRuby (10.0, head)
 
 jobs:
   build:
@@ -31,7 +31,7 @@ jobs:
       matrix:
         fail_on_low_coverage: [true]
         include:
-          - ruby: "3.1"
+          - ruby: "3.3"
             operating-system: windows-latest
             fail_on_low_coverage: false
           - ruby: head
@@ -44,10 +44,10 @@ jobs:
           - ruby: truffleruby-head
             operating-system: ubuntu-latest
             fail_on_low_coverage: false
-          - ruby: "jruby-9.4"
+          - ruby: "jruby-10.0"
             operating-system: ubuntu-latest
             fail_on_low_coverage: false
-          - ruby: "jruby-9.4"
+          - ruby: "jruby-10.0"
             operating-system: windows-latest
             fail_on_low_coverage: false
           - ruby: jruby-head
