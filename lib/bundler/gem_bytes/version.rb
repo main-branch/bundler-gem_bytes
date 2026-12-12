@@ -3,6 +3,6 @@
 module Bundler
   module GemBytes
     # The version of this gem
-    VERSION = '0.2.5'
+    VERSION = '0.3.0'
   end
 end

@@ -5,6 +5,19 @@ All notable changes to the process_executer gem will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.0](https://github.com/main-branch/bundler-gem_bytes/compare/v0.2.5...v0.3.0) (2026-12-12)
+
+
+### ⚠ BREAKING CHANGES
+
+* Ruby 3.1 and 3.2 are no longer supported. The gem now requires Ruby 3.3.0 or later.
+
+### Other Changes
+
+* Add .gitattributes to check out files with LF line endings ([161bacf](https://github.com/main-branch/bundler-gem_bytes/commit/161bacfa55d52036b36286e0c02afc9d3b6cd6e8))
+* Require main_branch_shared_rubocop_config 0.1.4 or later ([3e469f5](https://github.com/main-branch/bundler-gem_bytes/commit/3e469f5d968deaa16cd5975e3b7c7a4ef98d2bd9))
+* Require Ruby 3.3 or later ([7ce7dea](https://github.com/main-branch/bundler-gem_bytes/commit/7ce7dea382b00af5e2b962c6cf0b76b3e20d553f))
+
 ## [0.2.5](https://github.com/main-branch/bundler-gem_bytes/compare/v0.2.4...v0.2.5) (2026-04-24)
 
 
